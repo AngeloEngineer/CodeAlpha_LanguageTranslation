@@ -1,0 +1,389 @@
+[
+  {
+    "pattern": "il pleut des cordes",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Vivid weather idiom describing a heavy, torrential downpour.",
+    "registre": "Informal / Conversational.",
+    "variante_naturelle": "It's raining cats and dogs / It's pouring down.",
+    "astuce": "Never translate word-for-word as 'It rains ropes' in English."
+  },
+  {
+    "pattern": "raining cats and dogs",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Classic English idiom meaning it is raining heavily.",
+    "registre": "Informal / Figurative.",
+    "variante_naturelle": "Il pleut des cordes / Il tombe des hallebardes.",
+    "astuce": "Avoid literal animal translation; French uses 'ropes' (des cordes) instead."
+  },
+  {
+    "pattern": "casser les pieds",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Expresses annoyance or frustration when someone is being overly insistent.",
+    "registre": "Informal.",
+    "variante_naturelle": "To get on someone's nerves / To bother someone.",
+    "astuce": "In a professional setting, use 'to inconvenience' instead."
+  },
+  {
+    "pattern": "break a leg",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Theatrical idiom used to wish someone good luck right before a performance or presentation.",
+    "registre": "Informal / Encouraging.",
+    "variante_naturelle": "Bonne chance ! / Merde ! (in theater).",
+    "astuce": "Originates from stage superstition where wishing good luck directly was considered bad luck."
+  },
+  {
+    "pattern": "avoir le cafard",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Describes feeling temporarily sad, gloomy, or melancholic.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "To feel blue / To feel down in the dumps.",
+    "astuce": "English associates sadness with the color 'blue' rather than the French 'cockroach' (cafard)."
+  },
+  {
+    "pattern": "feel under the weather",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Indicates feeling slightly unwell, tired, or catching a mild cold.",
+    "registre": "Conversational / Neutral.",
+    "variante_naturelle": "Ne pas être dans son assiette / Être un peu patraque.",
+    "astuce": "Commonly used in workplace communication to politely explain low energy."
+  },
+  {
+    "pattern": "coûter les yeux de la tête",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Hyperbole emphasizing an exorbitant price.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "To cost an arm and a leg.",
+    "astuce": "French uses 'the eyes of the head', whereas English uses 'an arm and a leg'."
+  },
+  {
+    "pattern": "cost an arm and a leg",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Refers to something that is excessively expensive.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "Coûter les yeux de la tête / Coûter une fortune.",
+    "astuce": "In formal business writing, prefer 'to be prohibitively expensive'."
+  },
+  {
+    "pattern": "donner sa langue au chat",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Giving up on guessing the answer to a riddle or question.",
+    "registre": "Conversational.",
+    "variante_naturelle": "I give up! / Tell me the answer!",
+    "astuce": "Watch out for the false friend: 'Cat got your tongue?' means 'Why are you silent?'."
+  },
+  {
+    "pattern": "piece of cake",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Emphasizes that a task is very easy to accomplish.",
+    "registre": "Informal.",
+    "variante_naturelle": "C'est du gâteau ! / C'est un jeu d'enfant.",
+    "astuce": "Both languages share the pastry metaphor ('cake' / 'gâteau')."
+  },
+  {
+    "pattern": "c'est du gâteau",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Indicates that an activity is effortless.",
+    "registre": "Informal.",
+    "variante_naturelle": "It's a piece of cake! / It's a breeze.",
+    "astuce": "Avoid in technical documentation; use 'straightforward' instead."
+  },
+  {
+    "pattern": "poser un lapin",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Failing to show up for a scheduled meeting or date without notice.",
+    "registre": "Informal / Conversational.",
+    "variante_naturelle": "To stand someone up.",
+    "astuce": "The English phrasal verb places the pronoun in the middle: 'He stood me up'."
+  },
+  {
+    "pattern": "spill the beans",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Revealing confidential information or a surprise prematurely.",
+    "registre": "Informal.",
+    "variante_naturelle": "Vendre la mèche / Cracher le morceau.",
+    "astuce": "'Let the cat out of the bag' is a close synonym for accidental disclosure."
+  },
+  {
+    "pattern": "vendre la mèche",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Giving away a secret before the intended time.",
+    "registre": "Informal / Conversational.",
+    "variante_naturelle": "To spill the beans / To let the cat out of the bag.",
+    "astuce": "Historically derives from artillery warfare (betraying the fuse of a mine)."
+  },
+  {
+    "pattern": "mettre les pieds dans le plat",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Blundering into a sensitive or awkward topic.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "To put one's foot in one's mouth.",
+    "astuce": "English puts the foot 'in the mouth' rather than 'in the dish'."
+  },
+  {
+    "pattern": "hit the nail on the head",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Describing the exact root cause or making a pinpoint observation.",
+    "registre": "Conversational / Professional.",
+    "variante_naturelle": "Mettre dans le mille / Toucher juste.",
+    "astuce": "Widely used in engineering and business meetings to validate a colleague's point."
+  },
+  {
+    "pattern": "tomber dans les pommes",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Briefly losing consciousness.",
+    "registre": "Informal / Conversational.",
+    "variante_naturelle": "To pass out / To faint.",
+    "astuce": "'To faint' is neutral and clinical; 'to pass out' is more colloquial."
+  },
+  {
+    "pattern": "once in a blue moon",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Refers to an event that happens very rarely.",
+    "registre": "Conversational / Idiomatic.",
+    "variante_naturelle": "Tous les trente-six du mois.",
+    "astuce": "An astronomical 'blue moon' is the second full moon within a single calendar month."
+  },
+  {
+    "pattern": "avoir d'autres chats à fouetter",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Having much more urgent priorities to attend to.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "To have bigger fish to fry.",
+    "astuce": "English replaces cats with 'bigger fish to fry'."
+  },
+  {
+    "pattern": "bigger fish to fry",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Indicates having higher-priority tasks or strategic matters to handle.",
+    "registre": "Conversational.",
+    "variante_naturelle": "Avoir d'autres chats à fouetter.",
+    "astuce": "Fits naturally in informal product prioritization discussions."
+  },
+  {
+    "pattern": "tourner autour du pot",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Hesitating or avoiding addressing the core issue directly.",
+    "registre": "Conversational.",
+    "variante_naturelle": "To beat around the bush.",
+    "astuce": "Use 'Let's not beat around the bush' to mean 'Let's get straight to the point'."
+  },
+  {
+    "pattern": "beat around the bush",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Speaking evasively to delay abordar the main point.",
+    "registre": "Conversational.",
+    "variante_naturelle": "Tourner autour du pot.",
+    "astuce": "Originates from hunting, where beaters struck bushes to flush out game."
+  },
+  {
+    "pattern": "prendre ses jambes à son cou",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Running away as fast as possible.",
+    "registre": "Conversational / Figurative.",
+    "variante_naturelle": "To run for one's life / To take to one's heels.",
+    "astuce": "'To bolt' is a concise, natural English verb for sudden flight."
+  },
+  {
+    "pattern": "bite the bullet",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Facing an unavoidable, difficult decision with resolve.",
+    "registre": "Conversational / Professional.",
+    "variante_naturelle": "Serrer les dents / Prendre le taureau par les cornes.",
+    "astuce": "Frequently used when deciding to pay down technical debt or refactor legacy code."
+  },
+  {
+    "pattern": "appeler un chat un chat",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Speaking plainly and directly without euphemisms.",
+    "registre": "Conversational.",
+    "variante_naturelle": "To call a spade a spade.",
+    "astuce": "English refers to 'a spade' (farming tool) rather than 'a cat'."
+  },
+  {
+    "pattern": "blessing in disguise",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "An apparent setback that unexpectedly produces a positive outcome.",
+    "registre": "Conversational / Neutral.",
+    "variante_naturelle": "Un mal pour un bien.",
+    "astuce": "Very useful phrase during project retrospectives or post-mortems."
+  },
+  {
+    "pattern": "un mal pour un bien",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "A difficult event that ultimately leads to a better situation.",
+    "registre": "Conversational / Neutral.",
+    "variante_naturelle": "A blessing in disguise.",
+    "astuce": "Literally translates to 'a disguised blessing' in English."
+  },
+  {
+    "pattern": "chercher midi à quatorze heures",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Making a simple problem unnecessarily complicated.",
+    "registre": "Conversational.",
+    "variante_naturelle": "To overcomplicate things / To make a mountain out of a molehill.",
+    "astuce": "In software architecture, this aligns with violating the KISS principle."
+  },
+  {
+    "pattern": "burn the midnight oil",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Working or studying late into the night.",
+    "registre": "Conversational / Polished.",
+    "variante_naturelle": "Travailler tard dans la nuit / Veiller sur un projet.",
+    "astuce": "Refers to reading by oil lamp before electric lighting."
+  },
+  {
+    "pattern": "coup de foudre",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Sudden, overwhelming affection or enthusiasm.",
+    "registre": "Conversational.",
+    "variante_naturelle": "Love at first sight.",
+    "astuce": "'Lightning strike' only applies to actual weather phenomena in English."
+  },
+  {
+    "pattern": "couper la poire en deux",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Reaching a fair compromise between two parties.",
+    "registre": "Conversational / Negotiation.",
+    "variante_naturelle": "To split the difference / To meet halfway.",
+    "astuce": "Essential idiom for commercial and salary negotiations."
+  },
+  {
+    "pattern": "cut corners",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Skipping quality steps to save time or budget.",
+    "registre": "Professional / Conversational.",
+    "variante_naturelle": "Rogner sur la qualité / Prendre des raccourcis.",
+    "astuce": "Often used in the negative: 'We never cut corners on unit testing'."
+  },
+  {
+    "pattern": "être sur la même longueur d'onde",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Sharing a common understanding or vision.",
+    "registre": "Professional / Conversational.",
+    "variante_naturelle": "To be on the same wavelength / To be on the same page.",
+    "astuce": "'On the same page' is standard in English technical and product meetings."
+  },
+  {
+    "pattern": "on the same page",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Ensuring every stakeholder shares the exact same understanding.",
+    "registre": "Professional / Neutral.",
+    "variante_naturelle": "Être sur la même longueur d'onde / Être alignés.",
+    "astuce": "Ideal phrase to open or close an engineering design review."
+  },
+  {
+    "pattern": "faire d'une pierre deux coups",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Achieving two objectives with a single action.",
+    "registre": "Conversational.",
+    "variante_naturelle": "To kill two birds with one stone.",
+    "astuce": "A gentler modern variant in English is 'To feed two birds with one scone'."
+  },
+  {
+    "pattern": "get out of hand",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Describes a situation becoming difficult to control.",
+    "registre": "Conversational.",
+    "variante_naturelle": "Dégénérer / Échapper à tout contrôle.",
+    "astuce": "Often used when scope creep or latency starts escalating."
+  },
+  {
+    "pattern": "jeter l'éponge",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Giving up on a challenge or contest.",
+    "registre": "Conversational / Informal.",
+    "variante_naturelle": "To throw in the towel.",
+    "astuce": "Originates from boxing, where a trainer throws a towel into the ring."
+  },
+  {
+    "pattern": "garder la tête froide",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Remaining calm and rational under high pressure.",
+    "registre": "Conversational / Professional.",
+    "variante_naturelle": "To keep a cool head / To stay calm under pressure.",
+    "astuce": "Both languages use the exact same 'cool head' metaphor."
+  },
+  {
+    "pattern": "mettre la charrue avant les bœufs",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Doing things in the wrong logical order (e.g., deploying before testing).",
+    "registre": "Conversational.",
+    "variante_naturelle": "To put the cart before the horse.",
+    "astuce": "English places 'the cart before the horse' instead of 'the plow before the oxen'."
+  },
+  {
+    "pattern": "no pain no gain",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "Reminds that meaningful progress requires sustained effort.",
+    "registre": "Conversational / Motivational.",
+    "variante_naturelle": "On n'a rien sans rien.",
+    "astuce": "Concise proverb widely used in athletics and intensive technical training."
+  },
+  {
+    "pattern": "se creuser la tête",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Thinking hard to solve a tough problem.",
+    "registre": "Conversational.",
+    "variante_naturelle": "To rack one's brains.",
+    "astuce": "Note the spelling 'rack' (not 'wrack') and plural 'brains' in British/idiomatic usage."
+  },
+  {
+    "pattern": "rule of thumb",
+    "langue_source": "English",
+    "langue_cible": "French",
+    "nuance": "A practical, approximate heuristic based on experience rather than exact theory.",
+    "registre": "Professional / Technical.",
+    "variante_naturelle": "Règle empirique / En règle générale.",
+    "astuce": "Frequently used in Data Science to justify baseline thresholds."
+  },
+  {
+    "pattern": "veiller au grain",
+    "langue_source": "French",
+    "langue_cible": "English",
+    "nuance": "Watching closely to prevent potential issues.",
+    "registre": "Conversational / Polished.",
+    "variante_naturelle": "To keep a sharp lookout / To keep a close eye on things.",
+    "astuce": "Nautical origin: 'grain' refers to a sudden squall at sea."
+  }
+]

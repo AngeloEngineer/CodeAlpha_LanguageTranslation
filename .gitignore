@@ -1,0 +1,17 @@
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+
+# Cache Python & Tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & Variables d'environnement (NE JAMAIS COMMITER)
+.env
+.streamlit/secrets.toml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
